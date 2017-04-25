@@ -26,7 +26,7 @@ A wiki page for _IndoorMapConstruction_ **Trajectory Segmentation and Clustering
 Upon clustering, we will detect overlapping clusters to build a skeleton of the floor. Along with cluster shape evaluation, an indoor map of the building will be produced.
 
 ### Latest Results:  
-Clastering Example of a "W" shaped building:
-![alt text](https://github.com/eyalw711/IndoorMapConstruction/blob/master/Docs/first_time_clustering_12_trajs.png "Clustering")  
+Clustering Example of a "W" shaped building:
+![alt text](https://github.com/eyalw711/IndoorMapConstruction/blob/master/Docs/clustering_21Trajs_18eps_8MinLns.png "Clustering Results")  
 The bold lines are the convex hull surrounding all the line segments of a cluster. The segments themselves are the dashed lines inside.
-In this image the clustering was done on 12 simulated trajectories of 60 fixes each inside a "W" shaped building.
+In this image the clustering was done on 21 randomly simulated trajectories of 60 fixes each inside the "W" shaped building.
